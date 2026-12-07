@@ -1,4 +1,4 @@
-# Fatih Uysal
+# Fatih UYSAL
 
 **Offensive & Defensive Cybersecurity Researcher**
 
