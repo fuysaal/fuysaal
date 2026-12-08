@@ -9,3 +9,4 @@ Passionate about cybersecurity and technology, I'm constantly researching, testi
 ### Open-source contributions
 
 - [yogsec/Hacking-Tools #3](https://github.com/yogsec/Hacking-Tools/pull/3): added Dirsearch to the web application analysis tools
+- [scadastrangelove/awesome-ai-security-tools #342](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/342): added Llama-Primus-Merged, a cybersecurity-focused LLM, to the specialty security LLMs section
