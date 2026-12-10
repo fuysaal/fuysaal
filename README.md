@@ -12,3 +12,4 @@ Passionate about cybersecurity and technology, I'm constantly researching, testi
 - [scadastrangelove/awesome-ai-security-tools #342](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/342): added Llama-Primus-Merged, a cybersecurity-focused LLM, to the specialty security LLMs section
 - [OWASP/CheatSheetSeries #3168](https://github.com/OWASP/CheatSheetSeries/pull/3168): fixed dead OWASP WSTG links across the cheat sheets after the WSTG restructure
 - [Puliczek/awesome-mcp-security #537](https://github.com/Puliczek/awesome-mcp-security/pull/537): added MCP Scanner by Cisco AI Defense to the scanners and auditing section
+- [MISP/misp-warninglists #469](https://github.com/MISP/misp-warninglists/pull/469): added Turkish participation banks to the bank-website warning list
