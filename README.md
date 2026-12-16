@@ -6,6 +6,10 @@ Passionate about cybersecurity and technology, I'm constantly researching, testi
 
 [Website](https://fatihuysal.com/en/) · [LinkedIn](https://www.linkedin.com/in/fuysaal/) · [Medium](https://medium.com/@fuysaal)
 
+### Projects
+
+- [**Fuyplex**](https://github.com/fuysaal/fuyplex) — a free, offline SSH/SFTP client and terminal for Windows, Linux and macOS. No account, no telemetry; everything stays on your machine. Apache-2.0.
+
 ### Open-source contributions
 
 - [yogsec/Hacking-Tools #3](https://github.com/yogsec/Hacking-Tools/pull/3): added Dirsearch to the web application analysis tools
